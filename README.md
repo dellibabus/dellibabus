@@ -19,16 +19,16 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I’m a **Full Stack Developer** focused on building modern, production-ready web applications and backend systems that are fast, scalable, and business-friendly.
 
 ### What I do
-- ✅ Develop responsive and high-performing web applications
-- ✅ Build scalable REST APIs and backend services
-- ✅ Integrate third-party systems like payment gateways, WhatsApp, and email services
-- ✅ Create admin dashboards, analytics panels, and internal tools
-- ✅ Deliver end-to-end application solutions from frontend to deployment
+- Develop responsive and high-performing web applications
+- Build scalable REST APIs and backend services
+- Integrate third-party systems like payment gateways, WhatsApp, and email services
+- Create admin dashboards, analytics panels, and internal tools
+- Deliver end-to-end application solutions from frontend to deployment
 
 ---
 
@@ -75,53 +75,10 @@ I’m a **Full Stack Developer** focused on building modern, production-ready we
 
 ---
 
-## Specializations
-
-- Responsive Web Application Development
-- Full Stack Application Development
-- Admin Dashboards & CMS Development
-- REST API Development & Integration
-- Authentication & Authorization
-- Database Design & Integration
-- Real-Time Communication & Notifications
-- Payment Gateway Integration
-- Automated Email Notifications
-- WhatsApp Business API Integration
-- Analytics & Reporting Dashboards
-- E-Commerce & Booking Management Systems
-- Google Maps & Location-Based Services
-
----
-
-## Third-Party Integrations
-
-- **Payment Gateways:** Razorpay, Cashfree
-- **Messaging:** Meta WhatsApp Business API, SMS APIs
-- **Email Services:** EmailJS, Automated Email Delivery
-- **Real-Time Communication:** Socket.IO
-- **Maps & Location:** Google Maps API
-- **API Integration:** REST APIs
-- **Backend Services:** PostgreSQL, Supabase
-
----
-
-## 🌱 Current Focus
-
-- Building maintainable and scalable application architecture
-- Developing reliable backend APIs and database integrations
-- Designing intuitive user interfaces and dashboards
-- Integrating third-party services into real-world products
-- Improving performance, reliability, and user experience
-
----
-
-## 📬 Contact
+## Contact
 
 I’m open to opportunities, collaborations, and exciting product work.
 
-- Email: [sdellibabu8@gmail.com](mailto:sdellibabu8@gmail.com)
+- Email: [sdellibabu8@outlook.com](mailto:sdellibabu8@outlook.com)
 - LinkedIn: [Delli Babu S](https://www.linkedin.com/in/delli-babu-s/)
 
-<p align="center">
-  <i>Build . Innovate . Elevate.</i>
-</p>
